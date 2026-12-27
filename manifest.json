@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "LocalStorage Manager",
+  "version": "1.0",
+  "description": "View and manage the current website's localStorage.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": "icon.svg"
+  },
+  "icons": {
+    "48": "icon.svg"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "c8232cb7-6aec-4719-9ed5-9117b983f2e5@example.com",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}
